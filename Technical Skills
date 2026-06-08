@@ -1,0 +1,43 @@
+thirumala-qa-portfolio
+│
+├── Manual_Testing
+│   ├── Test_Scenarios
+│   ├── Test_Cases
+│   ├── RTM
+│   └── Defect_Reports
+│
+├── Automation_Testing
+│   ├── Selenium_Python
+│   ├── PyTest_Framework
+│   ├── Page_Object_Model
+│   └── Test_Reports
+│
+├── API_Testing
+│   ├── Postman_Collections
+│   ├── API_Test_Cases
+│   └── API_Reports
+│
+├── SQL_Validation
+│   ├── Joins
+│   ├── SubQueries
+│   ├── Data_Validation
+│   └── Sample_SQL_Queries
+│
+├── Skills
+│   ├── Python
+│   ├── Selenium_WebDriver
+│   ├── PyTest
+│   ├── Postman
+│   ├── SQL
+│   ├── JIRA
+│   ├── Jenkins
+│   ├── Git_GitHub
+│   └── Agile_Methodology
+│
+├── Agile_Documents
+│   ├── User_Stories
+│   ├── Sprint_Reports
+│   └── Sample_JIRA_Defects
+│
+├── README.md
+└── screenshots
